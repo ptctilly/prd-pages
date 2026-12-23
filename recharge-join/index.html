@@ -36,8 +36,7 @@ ul.pts{margin:0;padding-left:20px}ul.pts li{margin:3px 0}
 table.t{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 4px}
 table.t th{background:#FAFAFA;font-weight:600;text-align:left;border:1px solid var(--doc-border);padding:8px 10px;white-space:nowrap}
 table.t td{border:1px solid var(--doc-border);padding:8px 10px;vertical-align:top}
-tr.ver td{background:#FFF5F5;border-top:2px solid var(--mark-ver);border-bottom:2px solid var(--mark-ver)}tr.ver td:first-child{border-left:2px solid var(--mark-ver)}tr.ver td:last-child{border-right:2px solid var(--mark-ver)}
-li.vli{outline:2px solid var(--mark-ver);outline-offset:2px}
+li.vli{}
 .vtag{display:inline-block;background:var(--mark-ver);color:#fff;font-size:12px;line-height:18px;padding:0 5px;border-radius:3px;margin-left:6px;font-weight:400;white-space:nowrap}
 table.t td.no{white-space:nowrap;font-weight:600;color:var(--mark-new)}
 .tag{display:inline-block;font-size:12px;padding:0 6px;border-radius:4px;line-height:20px;margin-right:4px}
@@ -186,7 +185,7 @@ table.t td.no{white-space:nowrap;font-weight:600;color:var(--mark-new)}
 .ofr .xx{color:var(--h-grey);font-weight:400;margin-left:4px}
 .mtip{color:var(--h-grey2);font-size:11.8px;line-height:1.5;padding:2px 4px 6px 18px}
 .ofr.ok.gq .gift{background-image:url(data:image/png;base64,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)}
-#scRow{gap:20px}
+#scRow{gap:20px;flex-wrap:nowrap;overflow:visible}#scRow .h5-cap{min-height:3em}
 .tip{margin-top:10px}
 @media (max-width:800px){.doc-nav{position:static;width:auto;display:flex;flex-wrap:wrap;padding:8px max(16px,env(safe-area-inset-left,0px))}.doc-nav .logo{width:100%;padding:4px 0 8px}.doc-nav a{padding:8px 12px}.doc-main{margin-left:0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}}
 table.t{display:block;overflow-x:auto}.h5-row{overflow-x:auto}.flow{overflow-x:auto}
@@ -681,5 +680,6 @@ document.querySelectorAll('#stA button').forEach(b=>b.onclick=()=>{document.quer
 setA('def');setAdm('manual');
 window.addEventListener('load',fitAdm);
 </script>
+<script>(function(){const r=document.getElementById('scRow');if(!r)return;const fit=()=>{const w=r.parentElement.clientWidth;if(!w)return;const n=r.children.length,need=n*401+(n-1)*20;r.style.zoom=Math.min(1,w/need);};new ResizeObserver(fit).observe(r.parentElement);fit();})();</script>
 </body>
 </html>
