@@ -224,7 +224,7 @@ table.t{display:block;overflow-x:auto}.h5-row{overflow-x:auto}.flow{overflow-x:a
 <section class="sec on" id="s0">
 <h1>会员存款时可选择是否参与充值活动</h1>
 <div class="card">
-<h3 style="margin-top:0">需求简易说明<span class="vtag">12/23更新</span></h3>
+<h3 style="margin-top:0">需求简易说明</h3>
 <ul class="pts">
 <li><b>现况</b><ul class="pts" style="margin-top:2px"><li>充值活动只要达标就自动参加</li><li>赠送金额需打流水（如 3 倍）</li><li>不想打流水的会员没办法拒绝</li></ul></li>
 <li><b>改法</b>：后台每个充值活动可设定「<b>自动参与</b>」（现行）或「<b>手动参与</b>」</li>
@@ -242,7 +242,7 @@ table.t{display:block;overflow-x:auto}.h5-row{overflow-x:auto}.flow{overflow-x:a
 <tr><th>编号</th><th>需求名称</th><th>一句话说明</th><th>影响端</th><th>关联需求</th></tr>
 <tr><td>需求1</td><td>后台-参与方式配置</td><td>优惠活动管理 新建/编辑 充值活动时新增「参与方式」</td><td><span class="tag b">后台</span></td><td>需求2</td></tr>
 <tr><td>需求2</td><td>前台-存款页勾选参与</td><td>存款优惠分自动组 / 手动组；手动组带勾选框；到账按勾选结算</td><td><span class="tag g">前台 H5/APP</span></td><td>需求1</td></tr>
-<tr><td>需求3<span class="vtag">12/23更新</span></td><td>后台-加款计入统计</td><td>后台加款计入充值统计；自动参与照现行，手动参与默认勾选</td><td><span class="tag b">后台</span></td><td>需求2</td></tr>
+<tr><td>需求3</td><td>后台-加款计入统计</td><td>后台加款计入充值统计；自动参与照现行，手动参与默认勾选</td><td><span class="tag b">后台</span></td><td>需求2</td></tr>
 </table>
 
 <h2>全局规则</h2>
@@ -250,12 +250,12 @@ table.t{display:block;overflow-x:auto}.h5-row{overflow-x:auto}.flow{overflow-x:a
 <tr><th>编号</th><th>规则</th><th>说明</th></tr>
 <tr><td>G1</td><td>上线默认值</td><td>上线时已存在的充值活动 参与方式 = 自动参与，前台行为与现状完全一致</td></tr>
 <tr><td>G2</td><td>生效范围</td><td>所有站点、所有币种；仅活动类型 = 充值（首充 / 二次充值 / 三次充值 / 累计充值）</td></tr>
-<tr class="ver"><td>G3</td><td>生效 / 统计时点<span class="vtag">12/23更新</span></td><td><ul class="pts"><li>以存款 <b>到账时间</b> 为准，不以订单建立时间</li><li>配置保存后 <b>到账</b> 的存款才按新规则结算；之前已到账的不追溯</li><li>充值次数、累计金额、档位达标，都在 <b>到账时</b> 才统计；订单建立、未到账不计入</li></ul></td></tr>
+<tr class="ver"><td>G3</td><td>生效 / 统计时点</td><td><ul class="pts"><li>以存款 <b>到账时间</b> 为准，不以订单建立时间</li><li>配置保存后 <b>到账</b> 的存款才按新规则结算；之前已到账的不追溯</li><li>充值次数、累计金额、档位达标，都在 <b>到账时</b> 才统计；订单建立、未到账不计入</li></ul></td></tr>
 <tr><td>G4</td><td>选择粒度</td><td><ul class="pts"><li><b>首充 / 二次 / 三次</b>：按活动参与，同一活动只能勾一档（最高达标档）；到账按 R2 / R4 升降档</li><li><b>累计充值</b>：按档位逐条勾选，每档分别结算</li></ul></td></tr>
 <tr><td>G5</td><td>结果不可改</td><td>点击立即存款后，该笔订单的勾选结果锁定，前后台均不可修改</td></tr>
 <tr><td>G6</td><td>不在范围</td><td>活动页领取流程本身；打码计算逻辑（沿用现行）</td></tr>
-<tr class="ver"><td>G7</td><td>存款统计口径<span class="vtag">12/23更新</span></td><td><ul class="pts"><li>充值次数（首充 / 二次 / 三次）、累计充值金额、档位达标判断：统计 <b>前台存款 + 后台手动入款</b></li><li><b>自动参与、手动参与</b> 活动都统计</li></ul></td></tr>
-<tr class="ver"><td>G8</td><td>参与方式不可改<span class="vtag">12/23更新</span></td><td><ul class="pts"><li>活动的「自动参与 / 手动参与」<b>只能在新建活动时选择</b></li><li>保存后不论活动状态（未开始 / 进行中 / 已结束）都 <b>不可修改</b>；要换参与方式需新建活动</li><li>后台规则见需求1 ①-6</li></ul></td></tr>
+<tr class="ver"><td>G7</td><td>存款统计口径</td><td><ul class="pts"><li>充值次数（首充 / 二次 / 三次）、累计充值金额、档位达标判断：统计 <b>前台存款 + 后台手动入款</b></li><li><b>自动参与、手动参与</b> 活动都统计</li></ul></td></tr>
+<tr class="ver"><td>G8</td><td>参与方式不可改</td><td><ul class="pts"><li>活动的「自动参与 / 手动参与」<b>只能在新建活动时选择</b></li><li>保存后不论活动状态（未开始 / 进行中 / 已结束）都 <b>不可修改</b>；要换参与方式需新建活动</li><li>后台规则见需求1 ①-6</li></ul></td></tr>
 </table>
 
 
@@ -368,7 +368,7 @@ table.t{display:block;overflow-x:auto}.h5-row{overflow-x:auto}.flow{overflow-x:a
 <tr><td class="no">①-5</td><td>切换活动类型</td><td><ul class="pts"><li><b>仅限新建</b></li><li>充值 → 其他：字段隐藏并清空</li><li>其他 → 充值：重新显示，恢复 自动参与</li><li>编辑时活动类型禁用（现行），不可借此重设参与方式</li></ul></td></tr>
 <tr><td class="no">①-6</td><td>编辑限制</td><td><ul class="pts"><li><b>仅新建时可选</b></li><li>保存后编辑：任何状态都禁用，显示原值</li><li>要改参与方式 → 新建活动</li></ul></td></tr>
 <tr><td class="no">①-7</td><td>详情</td><td><ul class="pts"><li>「详情」显示参与方式，只读</li></ul></td></tr>
-<tr class="ver"><td class="no">①-8</td><td>生效<span class="vtag">12/23更新</span></td><td><ul class="pts"><li>按存款 <b>到账时间</b> 判断：活动保存后，到账的存款才按该活动的参与方式结算（G3）</li><li>参与方式（①-6）、门槛、奖励金额（现行）保存后不可修改；打码倍率照现行可改，按 <b>到账时</b> 的配置结算（R8）</li></ul></td></tr>
+<tr class="ver"><td class="no">①-8</td><td>生效</td><td><ul class="pts"><li>按存款 <b>到账时间</b> 判断：活动保存后，到账的存款才按该活动的参与方式结算（G3）</li><li>参与方式（①-6）、门槛、奖励金额（现行）保存后不可修改；打码倍率照现行可改，按 <b>到账时</b> 的配置结算（R8）</li></ul></td></tr>
 <tr><td class="no">①-9</td><td>与其他字段关系</td><td><ul class="pts"><li>与充值类型、打码倍率、派发方式 <b>无互斥</b></li><li>手动参与时打码倍率仍按本活动配置</li></ul></td></tr>
 <tr><td class="no">①-10</td><td>权限</td><td><ul class="pts"><li>沿用「新建 / 编辑 / 详情」按钮权限</li><li><b>不新增</b> 权限码</li></ul></td></tr>
 </table>
@@ -397,7 +397,7 @@ table.t{display:block;overflow-x:auto}.h5-row{overflow-x:auto}.flow{overflow-x:a
 <tr><td>C6</td><td>接口失败 / 超时</td><td>—</td><td>确定</td><td>保留已填内容</td><td>保存失败，请重试</td><td>接口保存成功? 否</td></tr>
 <tr><td>C7</td><td>重复点击</td><td>提交中</td><td>连点 确定</td><td>按钮 loading，仅提交一次</td><td>—</td><td>点击 确定</td></tr>
 <tr><td>C8</td><td>上线初始</td><td>上线前已有充值活动</td><td>打开 编辑 / 详情</td><td>显示 自动参与</td><td>—</td><td>编辑 → 禁用 显示原值</td></tr>
-<tr class="ver"><td>C9</td><td>无权限<span class="vtag">12/23更新</span></td><td>无新建 / 编辑权限</td><td>—</td><td>不可新建 / 编辑（按钮不显示，现行）；有详情权限仍可查看本字段（只读）</td><td>—</td><td>—</td></tr>
+<tr class="ver"><td>C9</td><td>无权限</td><td>无新建 / 编辑权限</td><td>—</td><td>不可新建 / 编辑（按钮不显示，现行）；有详情权限仍可查看本字段（只读）</td><td>—</td><td>—</td></tr>
 </table>
 
 <h3>空状态与异常</h3>
@@ -482,9 +482,9 @@ table.t{display:block;overflow-x:auto}.h5-row{overflow-x:auto}.flow{overflow-x:a
  <div style="flex:1;min-width:320px">
   <table class="t"><tr><th>编号</th><th>说明</th></tr>
   <tr><td class="no">②</td><td>手动参与组：组标题「可选择参与以下活动（可多选）」；每行 <b>右侧</b> 勾选框（与自动组 ✓ 同位置）；只展示可领档位（不符合不展示）；默认不勾选</td></tr>
-  <tr><td class="no">③</td><td>组下方固定说明文案（含「未勾选视为放弃」）<span class="vtag">12/23更新</span></td></tr>
+  <tr><td class="no">③</td><td>组下方固定说明文案（含「未勾选视为放弃」）</td></tr>
   <tr><td class="no">④</td><td>「您最高将收到」：活动赠送 = 自动组达标档位 + 手动组已勾选档位</td></tr>
-  <tr><td>—</td><td>自动参与组：不符合条件的档位不再展示<span class="vtag">12/23更新</span>；样式、文案、打勾逻辑沿用现行</td></tr>
+  <tr><td>—</td><td>自动参与组：不符合条件的档位不再展示；样式、文案、打勾逻辑沿用现行</td></tr>
   </table>
  </div>
 </div>
@@ -495,10 +495,10 @@ table.t{display:block;overflow-x:auto}.h5-row{overflow-x:auto}.flow{overflow-x:a
 <table class="t">
 <tr><th>编号</th><th>规则</th><th>说明</th></tr>
 <tr><td class="no">②</td><td>分组</td><td><ul class="pts"><li>自动参与组在上（现行），手动参与组在下</li><li>手动组勾选框在每行 <b>最右侧</b>（自动组 ✓ 的位置）</li><li>某组无活动：<b>整组不显示</b></li><li>两组都无：区块不显示（现行）</li></ul></td></tr>
-<tr class="ver"><td class="no">②-1</td><td>组内排序<span class="vtag">12/23更新</span><br><span class="muted" style="font-weight:400">决定会员看到的顺序</span></td><td><ul class="pts"><li>自动组、手动组各自排序；前一条相同，才看下一条</li></ul><table class="t" style="margin:6px 0 0"><tr><th>顺序</th><th>比较什么</th><th>范例</th></tr><tr><td>①</td><td><b>只展示可领档位</b>（②-2）<span class="vtag">12/23更新</span><br><span class="muted">以下 ②–⑤ 只在可领档位之间排序</span></td><td>首充 ≥100 / ≥1000 / ≥10000，存 1000 → 只展示「首充 ≥1000」</td></tr><tr><td>②</td><td>活动类型：首充 → 二次 → 三次 → 累计</td><td>「首充 ≥500」排在「累计充值 ≥500」前面</td></tr><tr><td>③</td><td>门槛金额：小的在前</td><td>「累计充值 ≥500」排在「累计充值 ≥1000」前面</td></tr><tr><td>④</td><td>门槛相同 → 赠送金额：小的在前</td><td>两个「累计充值 ≥1000」，送 18 的排在送 28 的前面</td></tr><tr><td>⑤</td><td>赠送也相同 → 活动开始时间：较近的在前</td><td>两个「累计充值 ≥1000 送 18」，12/20 开始的排在 12/01 开始的前面</td></tr></table><ul class="pts" style="margin-top:8px"><li>完整例子：存 1000，手动组有 4 个条件<ul class="pts" style="margin-top:2px"><li>累计 ≥500 送 5（已达标）</li><li>累计 ≥1000 送 18（已达标）</li><li>累计 ≥1000 送 28（已达标）</li><li>累计 ≥5000 送 38（未达标 → 不展示）</li></ul></li></ul></td></tr>
-<tr class="ver"><td class="no">②-2</td><td>展示条件<span class="vtag">12/23更新</span></td><td><ul class="pts"><li><b>只展示可领档位</b>：不符合条件的档位 <b>不展示</b>（移除原置灰行），自动组、手动组都适用</li><li>首充 / 二次 / 三次：按 <b>本次存款金额</b>，且只展示 <b>最高达标那一档</b>（②-10）</li><li>累计充值：按 <b>已累计 + 本次存款金额</b>，每个达标档都展示</li><li>某组没有可领档位 → 该组（含标题、全选）不显示</li><li>两组都没有（含未选金额）→「存款优惠」区块不显示</li></ul></td></tr>
+<tr class="ver"><td class="no">②-1</td><td>组内排序<br><span class="muted" style="font-weight:400">决定会员看到的顺序</span></td><td><ul class="pts"><li>自动组、手动组各自排序；前一条相同，才看下一条</li></ul><table class="t" style="margin:6px 0 0"><tr><th>顺序</th><th>比较什么</th><th>范例</th></tr><tr><td>①</td><td><b>输入金额后只展示可领档位</b>（②-2）<span class="vtag">12/29更新</span><br><span class="muted">未输入金额时展示全部，直接按 ②–⑤ 排序</span></td><td>首充 ≥100 / ≥1000 / ≥10000：未输入 → 三档都展示；存 1000 → 只展示「首充 ≥1000」</td></tr><tr><td>②</td><td>活动类型：首充 → 二次 → 三次 → 累计</td><td>「首充 ≥500」排在「累计充值 ≥500」前面</td></tr><tr><td>③</td><td>门槛金额：小的在前</td><td>「累计充值 ≥500」排在「累计充值 ≥1000」前面</td></tr><tr><td>④</td><td>门槛相同 → 赠送金额：小的在前</td><td>两个「累计充值 ≥1000」，送 18 的排在送 28 的前面</td></tr><tr><td>⑤</td><td>赠送也相同 → 活动开始时间：较近的在前</td><td>两个「累计充值 ≥1000 送 18」，12/20 开始的排在 12/01 开始的前面</td></tr></table><ul class="pts" style="margin-top:8px"><li>完整例子：存 1000，手动组有 4 个条件<ul class="pts" style="margin-top:2px"><li>累计 ≥500 送 5（已达标）</li><li>累计 ≥1000 送 18（已达标）</li><li>累计 ≥1000 送 28（已达标）</li><li>累计 ≥5000 送 38（未达标 → 不展示）</li></ul></li></ul></td></tr>
+<tr class="ver"><td class="no">②-2</td><td>展示条件<span class="vtag">12/29更新</span></td><td><ul class="pts"><li><b>未输入金额</b>：展示 <b>全部</b> 活动档位（自动组、手动组都显示）<span class="vtag">12/29更新</span><ul class="pts" style="margin-top:2px"><li>自动组不打勾；手动组勾选框、全选不可点</li><li>排序按 ②-1 的 ②–⑤</li></ul></li><li><b>输入金额后</b>：只展示 <b>可领档位</b>，不符合条件的档位不展示，自动组、手动组都适用</li><li>首充 / 二次 / 三次：按 <b>本次存款金额</b>，且只展示 <b>最高达标那一档</b>（②-10）</li><li>累计充值：按 <b>已累计 + 本次存款金额</b>，每个达标档都展示</li><li>输入金额后某组没有可领档位 → 该组（含标题、全选）不显示；两组都没有 →「存款优惠」区块不显示</li></ul></td></tr>
 <tr><td class="no">②-3</td><td>默认值</td><td><ul class="pts"><li>进入存款页：手动组 <b>全部不勾选</b></li><li>切换支付方式 / 通道：清空勾选</li></ul></td></tr>
-<tr class="ver"><td class="no">②-4</td><td>金额变更<span class="vtag">12/23更新</span></td><td><ul class="pts"><li>改金额即 <b>重新统计</b>（含「您最高将收到」）</li><li>改小：手动组 <b>勾选全部清空</b>，需重新勾选；不再符合的档位从列表移除；不提示</li><li>调大：新符合的档位 <b>出现</b>，手动组 <b>不自动勾选</b>（含之前被取消的）</li></ul></td></tr>
+<tr class="ver"><td class="no">②-4</td><td>金额变更</td><td><ul class="pts"><li>改金额即 <b>重新统计</b>（含「您最高将收到」）</li><li>改小：手动组 <b>勾选全部清空</b>，需重新勾选；不再符合的档位从列表移除；不提示</li><li>调大：新符合的档位 <b>出现</b>，手动组 <b>不自动勾选</b>（含之前被取消的）</li></ul></td></tr>
 <tr><td class="no">②-5</td><td>多选 / 不选</td><td><ul class="pts"><li>可多选，也可 <b>都不勾</b></li><li>不勾 = 本次存款不参与手动活动</li></ul></td></tr>
 <tr><td class="no">②-6</td><td>展开 / 收起</td><td><ul class="pts"><li>沿用现行：活动列表区 <b>固定高度</b>（约 3 行），区内上下滑动，页面不动</li><li>自动组与手动组在 <b>同一列表区</b>：自动组在前，手动组接在后面</li><li>两组合计 &gt;3 行才显示「展开」；展开显示全部，「收起」恢复固定高度</li><li>③ 说明文案固定在列表区下方，不随列表滑动</li></ul></td></tr>
 <tr><td class="no">②-7</td><td>已结算档位</td><td><ul class="pts"><li>已参与 / 已作废的档位 <b>不再出现</b></li></ul></td></tr>
@@ -514,23 +514,23 @@ table.t{display:block;overflow-x:auto}.h5-row{overflow-x:auto}.flow{overflow-x:a
 <li>　· 累计充值：每个达标档位都可 <b>分别勾选</b>，互不影响</li>
 <li>　· 「全选」只勾以上规则下的可勾档位</li>
 </ul></td></tr>
-<tr><td class="no">②-11</td><td>全选</td><td><ul class="pts"><li>位置：手动组标题下方，<b>右对齐</b>（与勾选框同一列）</li><li>点击：勾选手动组 <b>全部可勾档位</b>；已全部勾选时再点 = 全部取消</li><li>状态：可勾档位全部已勾 → 显示 ✓；否则空框</li><li>手动组无可领档位 → 手动组连同全选不显示（②-2）</li><li>改金额后有新可勾档位未勾 → 全选恢复空框，不自动勾</li></ul></td></tr>
-<tr class="ver"><td class="no">③</td><td>说明文案<span class="vtag">12/23更新</span></td><td><ul class="pts"><li>固定文案：「勾选的活动领取后需完成对应倍数流水；已达标但未勾选的优惠，到账后视为放弃」</li><li>「放弃」的意思：<ul class="pts" style="margin-top:2px"><li>首充 / 二次 / 三次：本次没勾 → 该次数优惠作废，之后不能再参与（R5）</li><li>累计：已达标没勾的档位 → 用掉，不再发放（R6）</li><li>未达标的档位 → <b>保留</b>，之后达标仍可勾</li><li>后台手动入款不适用：手动参与活动默认同意参与（R15）</li></ul></li></ul><table class="t" style="margin:6px 0 0"><tr><th>情境范例</th><th>会员操作</th><th>到账后结果</th></tr><tr><td>首充活动（手动）≥1000 送 18，第一次存 1000</td><td>没勾</td><td>首充优惠作废；之后再存也没有首充</td></tr><tr><td>累计活动（手动）≥500 / ≥1000 / ≥5000，已累计 0，本次存 1000</td><td>只勾 ≥500</td><td>≥500 参与；≥1000 放弃；≥5000 未达标 → 保留</td></tr><tr><td>同上，之后再存 4000（累计 5000）</td><td>勾 ≥5000</td><td>≥5000 参与（先前保留的档位达标后仍可勾）</td></tr><tr><td>运营后台加款 1000（首充、累计都是手动参与）</td><td>无需勾选</td><td>默认同意参与：首充、累计 ≥500 / ≥1000 照常结算；≥5000 保留</td></tr></table></td></tr>
+<tr><td class="no">②-11</td><td>全选</td><td><ul class="pts"><li>位置：手动组标题下方，<b>右对齐</b>（与勾选框同一列）</li><li>点击：勾选手动组 <b>全部可勾档位</b>；已全部勾选时再点 = 全部取消</li><li>状态：可勾档位全部已勾 → 显示 ✓；否则空框</li><li>未输入金额 → 全选不可点<span class="vtag">12/29更新</span>；输入金额后手动组无可领档位 → 手动组连同全选不显示（②-2）</li><li>改金额后有新可勾档位未勾 → 全选恢复空框，不自动勾</li></ul></td></tr>
+<tr class="ver"><td class="no">③</td><td>说明文案</td><td><ul class="pts"><li>固定文案：「勾选的活动领取后需完成对应倍数流水；已达标但未勾选的优惠，到账后视为放弃」</li><li>「放弃」的意思：<ul class="pts" style="margin-top:2px"><li>首充 / 二次 / 三次：本次没勾 → 该次数优惠作废，之后不能再参与（R5）</li><li>累计：已达标没勾的档位 → 用掉，不再发放（R6）</li><li>未达标的档位 → <b>保留</b>，之后达标仍可勾</li><li>后台手动入款不适用：手动参与活动默认同意参与（R15）</li></ul></li></ul><table class="t" style="margin:6px 0 0"><tr><th>情境范例</th><th>会员操作</th><th>到账后结果</th></tr><tr><td>首充活动（手动）≥1000 送 18，第一次存 1000</td><td>没勾</td><td>首充优惠作废；之后再存也没有首充</td></tr><tr><td>累计活动（手动）≥500 / ≥1000 / ≥5000，已累计 0，本次存 1000</td><td>只勾 ≥500</td><td>≥500 参与；≥1000 放弃；≥5000 未达标 → 保留</td></tr><tr><td>同上，之后再存 4000（累计 5000）</td><td>勾 ≥5000</td><td>≥5000 参与（先前保留的档位达标后仍可勾）</td></tr><tr><td>运营后台加款 1000（首充、累计都是手动参与）</td><td>无需勾选</td><td>默认同意参与：首充、累计 ≥500 / ≥1000 照常结算；≥5000 保留</td></tr></table></td></tr>
 <tr><td class="no">④</td><td>金额提示</td><td><ul class="pts"><li>活动赠送 = <b>自动组达标</b> + <b>手动组已勾选</b></li><li>支付赠送不变</li></ul></td></tr>
-<tr class="ver"><td>R1</td><td>提交<span class="vtag">12/23更新</span></td><td><ul class="pts"><li>点「立即存款」：勾选 <b>随订单记录</b>，提交后 <b>不可修改</b></li><li>此时 <b>尚未统计</b> 金额与次数，到账后才统计与结算（G3）</li></ul></td></tr>
+<tr class="ver"><td>R1</td><td>提交</td><td><ul class="pts"><li>点「立即存款」：勾选 <b>随订单记录</b>，提交后 <b>不可修改</b></li><li>此时 <b>尚未统计</b> 金额与次数，到账后才统计与结算（G3）</li></ul></td></tr>
 <tr><td>R2</td><td>到账结算</td><td><ul class="pts"><li><b>全部比照自动参与（现行）</b>：按实际到账金额、到账先后、结算周期、首充类取最高档、累计各档分别计算</li><li>手动组 <b>唯一差别</b>：只结算会员 <b>有勾选</b> 的活动 / 档位</li><li>首充 / 二次 / 三次：勾选 = 参与该活动，结算档位同自动（按实际到账取最高档，可升可降）</li></ul></td></tr>
 <tr><td>R3</td><td>订单未到账</td><td><ul class="pts"><li>取消订单 / 超时未付 / 审核拒绝</li><li>→ 勾选 <b>作废</b>，不参与任何活动</li></ul></td></tr>
 <tr><td>R4</td><td>到账金额与下单不同</td><td><ul class="pts"><li>比照自动：按 <b>实际到账金额</b> 重新判断</li><li>例：下单 500 勾首充 ≥100，到账 1500 → 按 ≥1000 结算；到账 50 → 无档达标，不参与</li></ul></td></tr>
 <tr><td>R5</td><td>首充 / 二次 / 三次</td><td><ul class="pts"><li>未勾选 → 该次数优惠 <b>作废</b>，不可再参与</li><li>充值次数统计 <b>不受影响</b></li></ul></td></tr>
 <tr><td>R6</td><td>未勾选档位（仅累计充值）</td><td><ul class="pts"><li>本条 <b>只适用累计充值</b>；首充 / 二次 / 三次按活动参与，见 R2 / R4</li><li><b>比照自动</b>：结算时按实际到账已达标的累计档位，本笔即结算掉</li><li>有勾 → 已参与；没勾 → <b>不参与，档位用掉</b>（不论下单时是否可勾）</li><li>结算后仍未达标 → 保留，之后达标再判断；本笔金额照常计入累计</li><li>例：已累计 0、本笔 600、累计档位 100 / 500 / 1000，只勾 100 → 100 参与、500 用掉、1000 保留</li></ul></td></tr>
 <tr><td>R7</td><td>活动页</td><td><ul class="pts"><li>仅 <b>已参与</b> 档位可领取</li><li>不参与：不可领取、不产生打码</li></ul></td></tr>
-<tr class="ver"><td>R8</td><td>领取与流水<span class="vtag">12/23更新</span></td><td><ul class="pts"><li>领取方式、过期作废：沿用现行</li><li>门槛、奖励金额：保存后不可修改（现行）</li><li>打码倍率：照现行可改，按 <b>到账时</b> 的活动配置计流水</li></ul></td></tr>
+<tr class="ver"><td>R8</td><td>领取与流水</td><td><ul class="pts"><li>领取方式、过期作废：沿用现行</li><li>门槛、奖励金额：保存后不可修改（现行）</li><li>打码倍率：照现行可改，按 <b>到账时</b> 的活动配置计流水</li></ul></td></tr>
 <tr><td>R9</td><td>后端校验</td><td><ul class="pts"><li>提交订单时 <b>后端逐档校验</b>，不依前台列表：</li><li>属于该会员 <b>站点 / 币种</b> 的手动参与活动；活动 <b>未结束、未停用</b></li><li>此档位 <b>未参与、未作废</b>（周期见 R13）</li><li>首充 / 二次 / 三次：符合 <b>当前充值次数</b>；同一活动 <b>只能提交一档</b>，且须为按下单金额的 <b>最高达标档</b>（②-10）</li><li>累计：按「已累计 + 本次」达标</li><li>任一不满足 → <b>整笔拒绝</b>、不建单；前台统一处理见 C14</li></ul></td></tr>
 <tr><td>R10</td><td>适用端</td><td><ul class="pts"><li>H5 / APP 同规则</li><li>所有支付方式（快速入账 / 钱包快充 / 数字货币）同规则</li></ul></td></tr>
 <tr><td>R11</td><td>下单后活动变动</td><td><ul class="pts"><li>到账时活动 <b>已结束 / 停用 / 删除</b></li><li>→ 该活动 <b>视为不参与</b>（自动组、手动组都适用）</li></ul></td></tr>
-<tr class="ver"><td>R12</td><td>勾选记录<span class="vtag">12/23更新</span></td><td><ul class="pts"><li>下单时只记录会员 <b>勾选了哪些档位</b>，用于到账结算</li><li>门槛、奖励金额不可修改（现行）；打码倍率按到账时配置（R8）；无需另存快照</li><li>到账时活动已结束 / 停用 / 删除 → 不参与（R11）</li></ul></td></tr>
+<tr class="ver"><td>R12</td><td>勾选记录</td><td><ul class="pts"><li>下单时只记录会员 <b>勾选了哪些档位</b>，用于到账结算</li><li>门槛、奖励金额不可修改（现行）；打码倍率按到账时配置（R8）；无需另存快照</li><li>到账时活动已结束 / 停用 / 删除 → 不参与（R11）</li></ul></td></tr>
 <tr><td>R13</td><td>多笔订单 / 结算周期</td><td><ul class="pts"><li>比照自动：按 <b>到账先后</b> 逐笔结算；同一档位一个周期只结算一次；首充只认第一笔到账</li><li>周期沿用现行：首充 / 二次 / 三次 = 会员终身一次；累计 = 活动期间</li><li>后台「活动条件（每日 / 每周 / 每月）」为 <b>投注类活动</b> 字段，充值类不显示，<b>不影响</b> 本需求的结算周期与累计重置</li></ul></td></tr>
-<tr class="ver"><td>R15</td><td>后台手动入款<span class="vtag">12/23更新</span></td><td><ul class="pts"><li>后台「加扣款 → 加款」<b>计入</b> 充值次数与累计金额（G7），按入款时间参与 R13 逐笔排序</li><li>自动参与活动：比照前台存款，达标即参与（现行）</li><li>手动参与活动：后台加款无会员勾选，且加扣款没有可选手动活动的字段 → <b>默认勾选</b>，按加款金额判断达标档位并结算（详见需求3）</li><li>例：后台加款 1000 → 计为首充、累计 +1000；首充、累计为手动参与 → 默认参与，达标档位照常结算</li></ul></td></tr>
+<tr class="ver"><td>R15</td><td>后台手动入款</td><td><ul class="pts"><li>后台「加扣款 → 加款」<b>计入</b> 充值次数与累计金额（G7），按入款时间参与 R13 逐笔排序</li><li>自动参与活动：比照前台存款，达标即参与（现行）</li><li>手动参与活动：后台加款无会员勾选，且加扣款没有可选手动活动的字段 → <b>默认勾选</b>，按加款金额判断达标档位并结算（详见需求3）</li><li>例：后台加款 1000 → 计为首充、累计 +1000；首充、累计为手动参与 → 默认参与，达标档位照常结算</li></ul></td></tr>
 <tr><td>R14</td><td>幂等（防重复）</td><td><ul class="pts"><li>「立即存款」带 <b>唯一请求号</b></li><li>明确失败（接口返回失败 / 未送出）→ <b>可直接重试</b></li><li>回应逾时 → <b>先按请求号查单</b>：查到进存款详情；确认未建立才可重试；查单也逾时 → 不建新单、提示确认中</li><li>支付重复回调 → 按订单号 <b>去重</b>，只结算一次</li></ul></td></tr>
 </table>
 
@@ -549,7 +549,7 @@ table.t{display:block;overflow-x:auto}.h5-row{overflow-x:auto}.flow{overflow-x:a
 <tr><td>4</td><td>☐ 赠送 28.00 · 3倍流水｜累计充值 ≥1000.00</td><td>C</td></tr>
 <tr><td>5</td><td>☐ 赠送 38.00 · 3倍流水｜累计充值 ≥2000.00</td><td>B</td></tr>
 </table>
-<ul class="pts" style="margin:6px 0 0"><li>3 个活动、5 个档位 → 前台 5 行；B、C 同为累计充值，混排按门槛升序；门槛相同按赠送金额小到大，再相同按活动开始时间近到远</li><li>上表列出全部档位供开发对照；前台只展示可领档位（②-2）。例：存 2000 → 自动组只展示「首充 ≥1000」；手动组展示 ≥500、≥1000、≥2000</li><li>原型 B 区「情境1」即此范例</li></ul>
+<ul class="pts" style="margin:6px 0 0"><li>3 个活动、5 个档位 → 前台 5 行；B、C 同为累计充值，混排按门槛升序；门槛相同按赠送金额小到大，再相同按活动开始时间近到远</li><li>上表即 <b>未输入金额</b> 时前台展示的全部档位<span class="vtag">12/29更新</span>；输入金额后只展示可领档位（②-2）。例：存 2000 → 自动组只展示「首充 ≥1000」；手动组展示 ≥500、≥1000、≥2000</li><li>原型 B 区「情境1」即此范例</li></ul>
 
 <h3>按钮状态表</h3>
 <table class="t">
@@ -566,17 +566,17 @@ table.t{display:block;overflow-x:auto}.h5-row{overflow-x:auto}.flow{overflow-x:a
 <tr><td>C1</td><td>只有自动参与活动</td><td>无手动参与活动</td><td>存款</td><td>与现行完全一致</td><td>—</td><td>有充值活动? 是</td></tr>
 <tr><td>C2</td><td>勾选多个</td><td>手动组 3 档达标</td><td>勾 2 档 → 立即存款 → 到账</td><td>2 档已参与，1 档不参与</td><td>—</td><td>订单到账</td></tr>
 <tr><td>C3</td><td>都不勾选</td><td>手动组有达标档位</td><td>直接 立即存款 → 到账</td><td>手动档位全部不参与；自动档位照常参与</td><td>—</td><td>都不勾选</td></tr>
-<tr class="ver"><td>C4</td><td>不符合条件<span class="vtag">12/23更新</span></td><td>金额低于门槛 / 首充类非最高档</td><td>选金额</td><td>该档位不展示</td><td>—</td><td>手动组 不符合不展示</td></tr>
-<tr class="ver"><td>C5</td><td>改小金额<span class="vtag">12/23更新</span></td><td>已勾选 ≥500、≥2000 档</td><td>金额 2000 改为 1000</td><td>手动组勾选全部清空；≥2000 从列表移除；重新统计</td><td>—</td><td>改小金额 清空手动组勾选</td></tr>
+<tr class="ver"><td>C4</td><td>不符合条件</td><td>金额低于门槛 / 首充类非最高档</td><td>选金额</td><td>该档位不展示</td><td>—</td><td>手动组 不符合不展示</td></tr>
+<tr class="ver"><td>C5</td><td>改小金额</td><td>已勾选 ≥500、≥2000 档</td><td>金额 2000 改为 1000</td><td>手动组勾选全部清空；≥2000 从列表移除；重新统计</td><td>—</td><td>改小金额 清空手动组勾选</td></tr>
 <tr><td>C6</td><td>切换支付方式</td><td>已勾选</td><td>切换 Tab / 通道</td><td>勾选清空（②-3）</td><td>—</td><td>—</td></tr>
 <tr><td>C7</td><td>明确失败</td><td>接口返回失败 / 请求未送出（断网）</td><td>立即存款</td><td>停留本页，保留金额与勾选，可重试</td><td>提交失败，请重试</td><td>明确失败</td></tr>
 <tr><td>C8</td><td>勾选活动已结束</td><td>停留期间某手动活动结束</td><td>立即存款</td><td>同 C14：拒绝提交；刷新存款优惠（该活动移除），清空手动组勾选</td><td>优惠信息已变更，请重新选择</td><td>勾选活动已结束</td></tr>
 <tr><td>C9</td><td>重复提交</td><td>提交中</td><td>连点立即存款</td><td>仅提交一次（现行）</td><td>—</td><td>提交订单</td></tr>
 <tr><td>C10</td><td>取消订单</td><td>存款详情页</td><td>取消订单</td><td>勾选作废（R3）</td><td>—</td><td>否 / 取消订单</td></tr>
-<tr class="ver"><td>C11</td><td>多笔订单（首充转二次）<span class="vtag">12/23更新</span></td><td>充值次数 0；两笔待支付订单都勾了首充档</td><td>两笔先后到账</td><td><ul class="pts"><li>第 1 笔到账：按首充结算</li><li>第 2 笔到账：首充已用 → 所勾首充档 <b>作废</b>；改按 <b>二次充值</b> 判断</li><li>二次活动为自动参与 → 照常参与</li><li>二次活动为手动参与 → 第 2 笔下单时未勾二次（当时不可勾）→ <b>不参与</b>，二次资格用掉（R5）</li><li>其余勾选的累计档照常结算</li></ul></td><td>—</td><td>按到账先后逐笔结算</td></tr>
+<tr class="ver"><td>C11</td><td>多笔订单（首充转二次）</td><td>充值次数 0；两笔待支付订单都勾了首充档</td><td>两笔先后到账</td><td><ul class="pts"><li>第 1 笔到账：按首充结算</li><li>第 2 笔到账：首充已用 → 所勾首充档 <b>作废</b>；改按 <b>二次充值</b> 判断</li><li>二次活动为自动参与 → 照常参与</li><li>二次活动为手动参与 → 第 2 笔下单时未勾二次（当时不可勾）→ <b>不参与</b>，二次资格用掉（R5）</li><li>其余勾选的累计档照常结算</li></ul></td><td>—</td><td>按到账先后逐笔结算</td></tr>
 <tr><td>C12</td><td>未登录</td><td>未登录</td><td>点 存款</td><td>跳登录（现行）</td><td>—</td><td>—</td></tr>
 <tr><td>C13</td><td>上线初始</td><td>上线前已下单未到账</td><td>到账</td><td>按自动参与处理（现行）</td><td>—</td><td>—</td></tr>
-<tr class="ver"><td>C14</td><td>后端校验不通过<span class="vtag">12/23更新</span></td><td>R9 任一项不通过：按下单金额不达标 / 档位已参与或作废 / 充值次数已变 / 活动结束或停用 / 站点或币种不符</td><td>立即存款</td><td><ul class="pts"><li>所有拒绝原因 <b>同一处理</b></li><li>不建单；刷新存款优惠</li><li>手动组勾选 <b>全部清空</b>；金额、支付方式保留</li><li>会员重新勾选后再提交</li></ul></td><td>优惠信息已变更，请重新选择</td><td>提交订单</td></tr>
+<tr class="ver"><td>C14</td><td>后端校验不通过</td><td>R9 任一项不通过：按下单金额不达标 / 档位已参与或作废 / 充值次数已变 / 活动结束或停用 / 站点或币种不符</td><td>立即存款</td><td><ul class="pts"><li>所有拒绝原因 <b>同一处理</b></li><li>不建单；刷新存款优惠</li><li>手动组勾选 <b>全部清空</b>；金额、支付方式保留</li><li>会员重新勾选后再提交</li></ul></td><td>优惠信息已变更，请重新选择</td><td>提交订单</td></tr>
 <tr><td>C15</td><td>回应逾时</td><td>请求已送出，前台未收到回应（结果未知）</td><td>系统自动按请求号查单；会员再点立即存款也先查单</td><td>查到订单 → 进入存款详情；确认未建立 → 可重试；查单也逾时 → 不建新单，提示确认中</td><td>订单确认中，请稍后在存款记录查看</td><td>回应逾时 → 按请求号查询</td></tr>
 <tr><td>C16</td><td>重复到账通知</td><td>支付渠道对同一订单回调两次</td><td>—</td><td>只结算一次，不重复发奖、不重复累计</td><td>—</td><td>订单到账</td></tr>
 <tr><td>C17</td><td>累计部分作废</td><td>已累计 0；档位 100 / 500 / 1000</td><td>存 600，只勾 100</td><td>100 已参与；500 作废；1000 保留，之后达标仍可勾选</td><td>—</td><td>按实际到账金额判断</td></tr>
@@ -586,15 +586,15 @@ table.t{display:block;overflow-x:auto}.h5-row{overflow-x:auto}.flow{overflow-x:a
 <tr><td>C21</td><td>到账变小降档 / 无档</td><td>下单 1000，勾首充 ≥1000</td><td>实际到账 500 / 50</td><td>500 → 按 ≥100 结算；50 → 该活动不参与</td><td>—</td><td>按实际到账金额判断</td></tr>
 <tr><td>C22</td><td>下单时未达标、结算时达标</td><td>累计 0，同时下单 A=400、B=100，都没勾 ≥500</td><td>A、B 先后到账</td><td>累计 500；≥500 随 B 结算，未勾 → 不参与、档位用掉（比照自动）</td><td>—</td><td>按实际到账金额判断</td></tr>
 <tr><td>C23</td><td>提交多档 / 非最高档</td><td>存 2000，绕过前台同时提交首充 ≥100、≥1000</td><td>立即存款</td><td>后端拒绝（R9）</td><td>优惠信息已变更，请重新选择</td><td>提交订单</td></tr>
-<tr class="ver"><td>C24</td><td>后台手动入款<span class="vtag">12/23更新</span></td><td>累计 0；有自动首充、手动累计活动</td><td>运营后台加款 1000</td><td>次数 +1（算首充）、累计 +1000；自动首充达标即参与；手动累计 <b>默认同意参与</b>，达标档位照常结算</td><td>—</td><td>订单到账</td></tr>
-<tr class="ver"><td>C25</td><td>未勾选视为放弃<span class="vtag">12/23更新</span></td><td>累计活动（手动）≥500 / ≥1000 / ≥5000，已累计 0</td><td>存 1000，只勾 ≥500 → 到账</td><td>≥500 参与；≥1000 放弃（用掉）；≥5000 保留，之后达标可勾</td><td>③ 固定文案</td><td>订单到账</td></tr>
+<tr class="ver"><td>C24</td><td>后台手动入款</td><td>累计 0；有自动首充、手动累计活动</td><td>运营后台加款 1000</td><td>次数 +1（算首充）、累计 +1000；自动首充达标即参与；手动累计 <b>默认同意参与</b>，达标档位照常结算</td><td>—</td><td>订单到账</td></tr>
+<tr class="ver"><td>C25</td><td>未勾选视为放弃</td><td>累计活动（手动）≥500 / ≥1000 / ≥5000，已累计 0</td><td>存 1000，只勾 ≥500 → 到账</td><td>≥500 参与；≥1000 放弃（用掉）；≥5000 保留，之后达标可勾</td><td>③ 固定文案</td><td>订单到账</td></tr>
 </table>
 
 <h3>空状态与异常</h3>
 <table class="t">
 <tr><th>编号</th><th>状态</th><th>触发条件</th><th>显示内容</th><th>可做操作</th></tr>
 <tr><td>E1</td><td>无手动参与活动</td><td>当前无手动活动</td><td>不显示 ② 分组</td><td>—</td></tr>
-<tr><td>E2</td><td>未选金额</td><td>进入存款页</td><td>无可领档位 →「存款优惠」区块不显示（②-2）</td><td>选金额</td></tr>
+<tr><td>E2</td><td>未选金额</td><td>进入存款页</td><td>展示全部活动档位；自动组不打勾、手动组不可勾（②-2）<span class="vtag">12/29更新</span></td><td>选金额</td></tr>
 <tr><td>E3</td><td>提交失败 / 结果未知</td><td>明确失败：见 C7；回应逾时：见 C15</td><td>明确失败：toast「提交失败，请重试」；逾时：先查单，查单也逾时显示「订单确认中，请稍后在存款记录查看」</td><td>明确失败：重新提交；逾时：查看存款记录，不另建新单</td></tr>
 <tr><td>E4</td><td>活动已结束</td><td>见 C8</td><td>toast「优惠信息已变更，请重新选择」，刷新列表、清空手动组勾选（同 C14）</td><td>重新勾选后提交</td></tr>
 </table>
@@ -602,7 +602,7 @@ table.t{display:block;overflow-x:auto}.h5-row{overflow-x:auto}.flow{overflow-x:a
 
 <!-- ======================= 需求3 ======================= -->
 <section class="sec" id="s3">
-<h1>需求3：后台-加款计入活动统计<span class="vtag">12/23更新</span></h1>
+<h1>需求3：后台-加款计入活动统计</h1>
 <div class="card">
 <h3 style="margin-top:0">需求简易说明</h3>
 <ul class="pts">
@@ -661,18 +661,19 @@ table.t{display:block;overflow-x:auto}.h5-row{overflow-x:auto}.flow{overflow-x:a
 
 <!-- ======================= 时程 ======================= -->
 <section class="sec" id="s8">
-<h1>时程<span class="vtag">12/23更新</span></h1>
+<h1>时程</h1>
 <ul class="pts">
 <li>起算：2026-12-24（四）</li>
 <li>BE 与 UI 并行；UI 完成后，后台 FE 与 H5 / APP 并行；开发全部完成后进测试环境验收</li>
+<li>测试负责人：<b>Duke</b><span class="vtag">12/29更新</span></li>
 </ul>
 <table class="t" style="max-width:900px;margin-top:10px">
 <tr><th style="width:150px">阶段</th><th style="width:80px">工作日</th><th style="width:130px">开始</th><th style="width:130px">结束</th><th>说明</th></tr>
 <tr><td>BE 开发</td><td>5</td><td>12/24（四）</td><td>12/29（二）</td><td>—</td></tr>
 <tr><td>UI 设计</td><td>5</td><td>12/24（四）</td><td>12/29（二）</td><td>与 BE 并行</td></tr>
 <tr><td>后台 FE</td><td>1</td><td>12/30（三）</td><td>12/30（三）</td><td>UI 完成后开始</td></tr>
-<tr><td>H5 / APP</td><td>5</td><td>12/30（三）</td><td>01/04（一）</td><td>与后台 FE 并行</td></tr>
-<tr><td>测试环境验收</td><td>5</td><td>01/05（二）</td><td>01/10（日）</td><td>开发全部完成后</td></tr>
+<tr><td>H5 / APP<span class="vtag">12/29更新</span></td><td>6</td><td>12/30（三）</td><td>01/05（二）</td><td>与后台 FE 并行；与提测同日</td></tr>
+<tr><td>测试环境验收</td><td>5</td><td>01/05（二）</td><td>01/10（日）</td><td>01/05 提测；测试负责人：Duke<span class="vtag">12/29更新</span></td></tr>
 <tr><td>UAT 验收</td><td>2</td><td>01/11（一）</td><td>01/12（二）</td><td>—</td></tr>
 <tr><td><b>上线</b></td><td>—</td><td><b>01/13（三）</b></td><td>—</td><td>—</td></tr>
 </table>
@@ -688,6 +689,7 @@ table.t{display:block;overflow-x:auto}.h5-row{overflow-x:auto}.flow{overflow-x:a
 <tr><td>2026-11-12</td><td>Tilly</td><td><ul class="pts"><li>需求1：参与方式仅新建时可选，编辑任何状态都禁用（①-6、C4、流程图）；①-5 限定仅新建；需求2 C14 前置条件同步</li><li>需求1 / 需求2：规则表说明改为分点叙述</li><li>需求2：②-6 列表区沿用现行固定高度、区内滑动，手动组接在自动组后面，③ 固定在列表区下方</li><li>需求2：手动组勾选框移到每行最右侧；新增 ②-11 全选（规则、按钮状态、C19、原型）</li><li>需求说明 / 需求2：G4 区分首充类按活动选一档、累计按档位勾选；R6 限定累计充值；R13 注明「活动条件」为投注类字段、不影响充值结算周期</li><li>需求2：到账结算统一「比照自动参与」，手动组只多「是否勾选」；精简 R2 / R4 / R13；R6 改为结算时已达标未勾即用掉；C22 同步；R9 后端校验保留</li><li>需求2：最高档交叉情境 — R9 补同活动只能提交一档且须为最高达标档；R2 / R4 手动组首充类按实际到账升降档结算；R12 快照含所勾活动全部档位；R13 补结算周期；新增 C20–C23；流程图同步</li><li>需求2：②-1 可领档位置顶；新增 ②-10 档位取值（首充 / 二次 / 三次只取最高达标档、累计各档分别计算；手动组沿用并说明）；原型同步</li><li>需求2：新增 ②-9 多活动展示（不显示活动名称）与范例表；②-1 补同门槛排序（赠送金额小到大 → 开始时间近到远）</li><li>需求2：②-4 金额变更：改小自动取消且不可选，调大重新统计但不自动勾选；改 C5，新增 C18</li><li>需求2：区分「明确失败（可重试）」与「回应逾时（先查单）」，改 R14、C7、C15、E3、流程图</li><li>需求2：R6 累计作废范围限定为「本笔结算后已达标但未勾选」，新增 C17</li><li>需求2：新增 R13 多笔订单按到账先后结算、同档只结算一次、首充只认第一笔到账；改 C11</li><li>需求2：新增 R12 订单快照（门槛、奖励、倍率）；R8 改按快照；需求1 ①-8 同步</li><li>需求2：R9 后端校验补已参与 / 已作废、首充次数、站点与币种</li><li>需求2：新增 R14 幂等，新增 C15 回应逾时、C16 重复到账通知；流程图补逾时与逐笔结算</li></ul></td></tr>
 <tr><td>2026-11-18</td><td>Tilly</td><td><ul class="pts"><li>需求1：移除「参与方式」下方说明文字（原型与字段规则表）</li><li>需求1：修正「参与方式」标示框破图</li><li>需求2：移除「登录失效」情境（流程图分支、情境表），情境编号顺移；移除流程图上方异动说明</li></ul></td></tr>
 <tr><td>2026-12-23</td><td>Tilly</td><td><ul class="pts"><li>需求说明：新增 G7 存款统计口径（前台存款 + 后台手动入款，自动 / 手动参与都统计）</li><li>需求2：新增 R15 后台手动入款、C24</li><li>需求说明：范例改为「自动参与满足 2 个条件、手动参与满足 3 个条件」，补「档位」名词说明</li><li>需求说明 / 需求1 / 需求2：统计与生效时点统一为存款到账时间（G3、①-8、R1、R8、R12）</li><li>需求说明：需求简易说明改为白话（现况 / 改法 / 会员看到 / 举例 / 何时算数）；新增 G8「参与方式仅新建时可选、之后不可修改」</li><li>需求2：②-1 组内排序改为白话，并逐条附范例与完整例子</li><li>门槛、奖励金额编辑置灰（现行）；打码倍率照现行可改、按到账时配置结算；①-8 / R8 / R12 / C20 / C14 同步；后台原型「编辑」活动时间改为开始置灰、结束可改</li><li>评审修正：②-1 第①条改为「可领档位」置顶并附首充例；C11 补首充转二次结算；C9 权限文字与 ①-7 / ①-10 一致；R9 / C14 所有拒绝原因统一提示与清空勾选；C8 / E4 / 流程图「活动已结束」并入 C14；①-8 首句改述；C11 引用改 R5</li><li>需求2：③ 文案补「已达标但未勾选的优惠，到账后视为放弃」，附情境范例；新增 C25</li><li>需求2：不符合条件的档位不展示（移除置灰），自动组、手动组都适用；②-1 / ②-2 / ②-4 / ②-10 / ②-11 / C4 / C5 / E2 / 流程图 / 原型同步</li><li>需求2：后台加款计入统计，手动参与活动默认同意参与（R15 / C24 / ③ 范例）</li><li>需求2：改小金额 → 手动组勾选全部清空（②-4 / ②-10 / C5 / 流程图 / 原型）</li><li>新增需求3「后台-加款计入统计」：加款计入统计，自动参与照现行，手动参与默认勾选（原因：加扣款没有可选手动参与活动的字段）（流程图、原型、PRD、情境）</li><li>新增「时程」章节：12/24 起算，预计 01/13 上线</li></ul></td></tr>
+<tr><td>2026-12-29</td><td>Tilly</td><td><ul class="pts"><li>时程：H5 / APP 结束日改为 01/05（与提测同日）；新增测试负责人 Duke</li><li>需求2：未输入金额展示全部活动档位（不可勾）；输入金额后只展示可领档位（②-1 / ②-2 / ②-11 / E2 / 范例 / 原型）</li></ul></td></tr>
 </table>
 </section>
 </main>
@@ -739,12 +741,12 @@ const fmt=n=>n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDi
 const ONE=['首充','二次充值','三次充值'];
 function elig(o,list){if(!(amtSel>0&&amtSel>=o.m))return false;if(ONE.includes(o.c)){const mx=Math.max(...list.filter(x=>x.c===o.c&&amtSel>=x.m).map(x=>x.m));return o.m===mx;}return true;}
 function ord(list){return list.slice().sort((a,b)=>(elig(b,list)-elig(a,list)));}
-function rowH(o,i,man,list){const ok=elig(o,list);const on=man&&chk.has(o.m);const lit=ok;
- return '<div class="ofr'+(lit?' ok':'')+(man&&ok&&!on?' gq':'')+(man?' mr':'')+(man&&!ok?' na':'')+'" data-m="'+o.m+'"><span class="gv"><i class="gift"></i>赠送 <span class="v">'+fmt(o.g)+'</span>'+(man?'<span class="xx">· '+o.x+'倍流水</span>':'')+'</span><span>'+o.c+' ≥'+o.m.toFixed(2)+(man?'<i class="cbx'+(on?' on':'')+'" style="margin-left:10px">'+(on?'✓':'')+'</i>':'<span class="ck">✓</span>')+'</span></div>';}
+function rowH(o,i,man,list){const ok=elig(o,list);const on=man&&chk.has(o.m);const pre=!amtSel;const lit=ok||pre;
+ return '<div class="ofr'+(lit?' ok':'')+(man&&ok&&!on?' gq':'')+(man?' mr':'')+(man&&!ok&&!pre?' na':'')+'" data-m="'+o.m+'"><span class="gv"><i class="gift"></i>赠送 <span class="v">'+fmt(o.g)+'</span>'+(man?'<span class="xx">· '+o.x+'倍流水</span>':'')+'</span><span>'+o.c+' ≥'+o.m.toFixed(2)+(man?'<i class="cbx'+(on?' on':'')+'" style="margin-left:10px'+(pre?';opacity:.35':'')+'">'+(on?'✓':'')+'</i>':'<span class="ck"'+(pre?' style="visibility:hidden"':'')+'>✓</span>')+'</span></div>';}
 function toastA(t){const e=$('toastA');e.textContent=t;e.classList.remove('hide');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.add('hide'),2200);}
 function renderA(){document.querySelectorAll('.amt').forEach(e=>e.classList.toggle('on',+e.dataset.a===amtSel));
  MAN.forEach(o=>{if(!elig(o,MAN))chk.delete(o.m);});
- const EA=AUTO.filter(o=>elig(o,AUTO)),EM=MAN.filter(o=>elig(o,MAN));const showA=modeA!=='man'&&EA.length>0,showM=modeA!=='auto'&&EM.length>0;$('olist').parentElement.style.display=(showA||showM)?'':'none';$('grpAuto').classList.toggle('hide',!showA);$('grpMan').classList.toggle('hide',!showM);$('grpMan').style.marginTop=showA?'10px':'14px';
+ const EA=amtSel?AUTO.filter(o=>elig(o,AUTO)):AUTO.slice(),EM=amtSel?MAN.filter(o=>elig(o,MAN)):MAN.slice();const showA=modeA!=='man'&&EA.length>0,showM=modeA!=='auto'&&EM.length>0;$('olist').parentElement.style.display=(showA||showM)?'':'none';$('grpAuto').classList.toggle('hide',!showA);$('grpMan').classList.toggle('hide',!showM);$('grpMan').style.marginTop=showA?'10px':'14px';
  const cut=a=>a;const many=((showA?EA.length:0)+(showM?EM.length:0))>3;$('olist').classList.toggle('open',expA||!many);$('expA').style.display=many?'':'none';$('mtipA').classList.toggle('hide',!showM);$('expA').textContent=expA?'收起 ⌃':'展开 ⌄';
  $('rowsAuto').innerHTML=ord(EA).map((o,i)=>rowH(o,i,false,AUTO)).join('');$('rowsMan').innerHTML=ord(EM).map((o,i)=>rowH(o,i,true,MAN)).join('');
  document.querySelectorAll('#rowsMan .ofr').forEach(r=>r.onclick=()=>{const m=+r.dataset.m;if(busy||!elig(MAN.find(o=>o.m===m),MAN))return;chk.has(m)?chk.delete(m):chk.add(m);renderA();});
