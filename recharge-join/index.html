@@ -432,17 +432,19 @@ table.t{display:block;overflow-x:auto}.h5-row{overflow-x:auto}.flow{overflow-x:a
 <p class="legend">角色：<i style="background:#E9FDF3;border:1px solid #16B86A"></i>前台会员<i style="background:#F5F5F5;border:1px solid #8C8C8C"></i>系统处理<i style="background:#E6F4FF;border:1px solid #1890FF"></i>自动参与（现行）<i style="background:#FFF1F0;border:1px solid #FF4D4F"></i>异常</p></div>
 
 <h2>原型</h2>
-<h3 style="margin-top:4px">A. 存款页三种情境（静态展示为展开状态，金额均为 2000；收起时的固定高度与区内滑动见 B）</h3>
+<h3 style="margin-top:4px">A. 存款页四种情境（静态展示为展开状态；情境1–3 金额均为 2000，情境4 未输入金额；收起时的固定高度与区内滑动见 B）<span class="vtag">12/29更新</span></h3>
 <div class="h5-row" id="scRow">
  <div class="h5-col"><p class="h5-cap">情境1：自动 + 手动（例：自动参与满足 2 个条件、手动参与满足 3 个条件）</p><div class="phone auto sc" data-m="mix"></div></div>
  <div class="h5-col"><p class="h5-cap">情境2：只有自动</p><div class="phone auto sc" data-m="auto"></div></div>
  <div class="h5-col"><p class="h5-cap">情境3：只有手动</p><div class="phone auto sc" data-m="man"></div></div>
+ <div class="h5-col"><p class="h5-cap">情境4：未输入金额（展示全部档位，均未勾选）<span class="vtag">12/29更新</span></p><div class="phone auto sc" data-m="none"></div></div>
 </div>
 <table class="t" style="margin-top:12px">
 <tr><th>情境</th><th>后台配置</th><th>存款优惠显示</th><th>「您最高将收到」活动赠送</th><th>到账结算</th></tr>
 <tr><td>情境1</td><td>同时存在自动参与、手动参与活动</td><td>自动组「已自动参与以下活动」在上；手动组「可选择参与以下活动（可多选）」在下，带勾选框</td><td>自动组达标 + 手动组已勾选</td><td>自动组达标即参与；手动组仅勾选的参与</td></tr>
 <tr><td>情境2</td><td>只有自动参与活动</td><td>与现行完全一致，不显示手动组</td><td>自动组达标（现行）</td><td>现行</td></tr>
 <tr><td>情境3</td><td>只有手动参与活动</td><td>只显示手动组，不显示「已自动参与」标题</td><td>手动组已勾选；都不勾 = 0.00</td><td>仅勾选的参与</td></tr>
+<tr class="ver"><td>情境4<span class="vtag">12/29更新</span></td><td>任一配置（例：自动 + 手动）</td><td>未输入金额：两组展示 <b>全部</b> 档位；自动组不打勾，手动组勾选框、全选不可点（②-2）</td><td>不显示（未输入金额）</td><td>—（需先输入金额并存款）</td></tr>
 </table>
 <h3>B. 可交互原型</h3>
 <div class="states" id="stA">
@@ -690,7 +692,7 @@ table.t{display:block;overflow-x:auto}.h5-row{overflow-x:auto}.flow{overflow-x:a
 <tr><td>2026-11-12</td><td>Tilly</td><td><ul class="pts"><li>需求1：参与方式仅新建时可选，编辑任何状态都禁用（①-6、C4、流程图）；①-5 限定仅新建；需求2 C14 前置条件同步</li><li>需求1 / 需求2：规则表说明改为分点叙述</li><li>需求2：②-6 列表区沿用现行固定高度、区内滑动，手动组接在自动组后面，③ 固定在列表区下方</li><li>需求2：手动组勾选框移到每行最右侧；新增 ②-11 全选（规则、按钮状态、C19、原型）</li><li>需求说明 / 需求2：G4 区分首充类按活动选一档、累计按档位勾选；R6 限定累计充值；R13 注明「活动条件」为投注类字段、不影响充值结算周期</li><li>需求2：到账结算统一「比照自动参与」，手动组只多「是否勾选」；精简 R2 / R4 / R13；R6 改为结算时已达标未勾即用掉；C22 同步；R9 后端校验保留</li><li>需求2：最高档交叉情境 — R9 补同活动只能提交一档且须为最高达标档；R2 / R4 手动组首充类按实际到账升降档结算；R12 快照含所勾活动全部档位；R13 补结算周期；新增 C20–C23；流程图同步</li><li>需求2：②-1 可领档位置顶；新增 ②-10 档位取值（首充 / 二次 / 三次只取最高达标档、累计各档分别计算；手动组沿用并说明）；原型同步</li><li>需求2：新增 ②-9 多活动展示（不显示活动名称）与范例表；②-1 补同门槛排序（赠送金额小到大 → 开始时间近到远）</li><li>需求2：②-4 金额变更：改小自动取消且不可选，调大重新统计但不自动勾选；改 C5，新增 C18</li><li>需求2：区分「明确失败（可重试）」与「回应逾时（先查单）」，改 R14、C7、C15、E3、流程图</li><li>需求2：R6 累计作废范围限定为「本笔结算后已达标但未勾选」，新增 C17</li><li>需求2：新增 R13 多笔订单按到账先后结算、同档只结算一次、首充只认第一笔到账；改 C11</li><li>需求2：新增 R12 订单快照（门槛、奖励、倍率）；R8 改按快照；需求1 ①-8 同步</li><li>需求2：R9 后端校验补已参与 / 已作废、首充次数、站点与币种</li><li>需求2：新增 R14 幂等，新增 C15 回应逾时、C16 重复到账通知；流程图补逾时与逐笔结算</li></ul></td></tr>
 <tr><td>2026-11-18</td><td>Tilly</td><td><ul class="pts"><li>需求1：移除「参与方式」下方说明文字（原型与字段规则表）</li><li>需求1：修正「参与方式」标示框破图</li><li>需求2：移除「登录失效」情境（流程图分支、情境表），情境编号顺移；移除流程图上方异动说明</li></ul></td></tr>
 <tr><td>2026-12-23</td><td>Tilly</td><td><ul class="pts"><li>需求说明：新增 G7 存款统计口径（前台存款 + 后台手动入款，自动 / 手动参与都统计）</li><li>需求2：新增 R15 后台手动入款、C24</li><li>需求说明：范例改为「自动参与满足 2 个条件、手动参与满足 3 个条件」，补「档位」名词说明</li><li>需求说明 / 需求1 / 需求2：统计与生效时点统一为存款到账时间（G3、①-8、R1、R8、R12）</li><li>需求说明：需求简易说明改为白话（现况 / 改法 / 会员看到 / 举例 / 何时算数）；新增 G8「参与方式仅新建时可选、之后不可修改」</li><li>需求2：②-1 组内排序改为白话，并逐条附范例与完整例子</li><li>门槛、奖励金额编辑置灰（现行）；打码倍率照现行可改、按到账时配置结算；①-8 / R8 / R12 / C20 / C14 同步；后台原型「编辑」活动时间改为开始置灰、结束可改</li><li>评审修正：②-1 第①条改为「可领档位」置顶并附首充例；C11 补首充转二次结算；C9 权限文字与 ①-7 / ①-10 一致；R9 / C14 所有拒绝原因统一提示与清空勾选；C8 / E4 / 流程图「活动已结束」并入 C14；①-8 首句改述；C11 引用改 R5</li><li>需求2：③ 文案补「已达标但未勾选的优惠，到账后视为放弃」，附情境范例；新增 C25</li><li>需求2：不符合条件的档位不展示（移除置灰），自动组、手动组都适用；②-1 / ②-2 / ②-4 / ②-10 / ②-11 / C4 / C5 / E2 / 流程图 / 原型同步</li><li>需求2：后台加款计入统计，手动参与活动默认同意参与（R15 / C24 / ③ 范例）</li><li>需求2：改小金额 → 手动组勾选全部清空（②-4 / ②-10 / C5 / 流程图 / 原型）</li><li>新增需求3「后台-加款计入统计」：加款计入统计，自动参与照现行，手动参与默认勾选（原因：加扣款没有可选手动参与活动的字段）（流程图、原型、PRD、情境）</li><li>新增「时程」章节：12/24 起算，预计 01/13 上线</li></ul></td></tr>
-<tr><td>2026-12-29</td><td>Tilly</td><td><ul class="pts"><li>时程：H5 / APP 结束日改为 01/05（与提测同日）；新增测试负责人 Duke</li><li>需求2：未输入金额展示全部活动档位（不可勾）；输入金额后只展示可领档位（②-1 / ②-2 / ②-11 / E2 / 范例 / 原型）</li><li>需求2：新增 ②-12 汇率显示：后端接口返回，显示到小数点后 4 位，后面舍去</li></ul></td></tr>
+<tr><td>2026-12-29</td><td>Tilly</td><td><ul class="pts"><li>时程：H5 / APP 结束日改为 01/05（与提测同日）；新增测试负责人 Duke</li><li>需求2：未输入金额展示全部活动档位（不可勾）；输入金额后只展示可领档位（②-1 / ②-2 / ②-11 / E2 / 范例 / 原型）</li><li>需求2：原型新增情境4「未输入金额，展示全部档位、均未勾选」</li><li>需求2：新增 ②-12 汇率显示：后端接口返回，显示到小数点后 4 位，后面舍去</li></ul></td></tr>
 </table>
 </section>
 </main>
@@ -770,7 +772,7 @@ function setA(v){amtSel=0;chk=new Set();busy=false;modeA='mix';expA=false;MAN=MA
  renderA();}
 document.querySelectorAll('#stA button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#stA button').forEach(x=>x.classList.remove('on'));b.classList.add('on');setA(b.dataset.v);});
 // 三种情境静态图
-['mix','auto','man'].forEach(m=>{setA('def');modeA=m;amtSel=2000;chk=new Set(m==='auto'?[]:[500,2000]);renderA();
+['mix','auto','man','none'].forEach(m=>{setA('def');modeA=m==='none'?'mix':m;amtSel=m==='none'?0:2000;chk=new Set(m==='auto'||m==='none'?[]:[500,2000]);renderA();
  const c=$('phA').cloneNode(true);c.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));c.removeAttribute('id');c.querySelector('.toast')&&c.querySelector('.toast').remove();
  if(m==='auto'){c.querySelectorAll('.mk-lb:not(.keep),.no-c,.vmark').forEach(e=>e.remove());c.querySelectorAll('.olist').forEach(e=>e.style.outline='none');c.querySelectorAll('.mk-new').forEach(e=>e.classList.remove('mk-new'));}
  c.querySelectorAll('.ofr,.amt,.exp,.sub').forEach(e=>e.style.pointerEvents='none');c.querySelectorAll('.olist').forEach(e=>e.classList.add('open'));c.querySelectorAll('.exp').forEach(e=>e.textContent='收起 ⌃');
